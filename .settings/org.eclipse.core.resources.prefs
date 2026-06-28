@@ -1,0 +1,9 @@
+eclipse.preferences.version=1
+encoding//WebContent/cart.jsp=UTF-8
+encoding//WebContent/index.jsp=UTF-8
+encoding//src/addmin/DBConnection.java=UTF-8
+encoding//src/addmin/DatabaseConfig.java=UTF-8
+encoding//src/com/webapp/DBConnection.java=UTF-8
+encoding//src/com/webapp/DatabaseConfig.java=UTF-8
+encoding//src/com/webapp/LoginServlet.java=UTF-8
+encoding//src/com/webapp/RegisterServlet.java=UTF-8
